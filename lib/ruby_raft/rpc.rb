@@ -25,15 +25,15 @@ module RubyRaft
 
     # Invoked by leader to replicate log entries; also used as heartbeat.
     class AppendEntries
-      attr_reader :term, :leader_id, :prev_log_index, :prev_log_term, :entries, :leader_commit
+      attr_reader :term, :leader_id, :prev_log_index, :prev_log_term, :entries, :leader_commit_index
 
-      def initialize(term:, leader_id:, prev_log_index:, prev_log_term:, entries:, leader_commit:)
+      def initialize(term:, leader_id:, prev_log_index:, prev_log_term:, entries:, leader_commit_index:)
         @term = term
         @leader_id = leader_id
         @prev_log_index = prev_log_index
         @prev_log_term = prev_log_term
         @entries = entries
-        @leader_commit = leader_commit
+        @leader_commit_index = leader_commit_index
       end
     end
 

@@ -21,12 +21,12 @@ RSpec.describe RubyRaft::RPC do
 
   describe RubyRaft::RPC::AppendEntries do
     it 'initializes correctly' do
-      req = described_class.new(term: 1, leader_id: 10, prev_log_index: 3, prev_log_term: 1, entries: [], leader_commit: 5)
+      req = described_class.new(term: 1, leader_id: 10, prev_log_index: 3, prev_log_term: 1, entries: [], leader_commit_index: 5)
       expect(req.term).to eq(1)
       expect(req.leader_id).to eq(10)
       expect(req.prev_log_index).to eq(3)
       expect(req.entries).to eq([])
-      expect(req.leader_commit).to eq(5)
+      expect(req.leader_commit_index).to eq(5)
     end
   end
 

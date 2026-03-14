@@ -1,13 +1,30 @@
-example_id                | status | run_time        |
-------------------------- | ------ | --------------- |
-./spec/log_spec.rb[1:1]   | passed | 0.00204 seconds |
-./spec/log_spec.rb[1:2]   | passed | 0.00011 seconds |
-./spec/log_spec.rb[1:3]   | passed | 0.00009 seconds |
-./spec/log_spec.rb[1:4]   | passed | 0.00009 seconds |
-./spec/rpc_spec.rb[1:1:1] | passed | 0.00008 seconds |
-./spec/rpc_spec.rb[1:2:1] | passed | 0.00051 seconds |
-./spec/rpc_spec.rb[1:3:1] | passed | 0.00009 seconds |
-./spec/rpc_spec.rb[1:4:1] | passed | 0.00007 seconds |
-./spec/timer_spec.rb[1:1] | passed | 0.0001 seconds  |
-./spec/timer_spec.rb[1:2] | passed | 0.03267 seconds |
-./spec/timer_spec.rb[1:3] | passed | 0.03316 seconds |
+example_id                              | status | run_time        |
+--------------------------------------- | ------ | --------------- |
+./spec/log_spec.rb[1:1]                 | passed | 0.00219 seconds |
+./spec/log_spec.rb[1:2]                 | passed | 0.0001 seconds  |
+./spec/log_spec.rb[1:3]                 | passed | 0.00009 seconds |
+./spec/log_spec.rb[1:4]                 | passed | 0.00008 seconds |
+./spec/network_simulator_spec.rb[1:1:1] | passed | 0.00676 seconds |
+./spec/network_simulator_spec.rb[1:2:1] | passed | 0.00049 seconds |
+./spec/network_simulator_spec.rb[1:2:2] | passed | 0.00044 seconds |
+./spec/network_simulator_spec.rb[1:2:3] | passed | 0.0005 seconds  |
+./spec/network_simulator_spec.rb[1:3:1] | passed | 0.00057 seconds |
+./spec/network_simulator_spec.rb[1:3:2] | passed | 0.00056 seconds |
+./spec/network_simulator_spec.rb[1:4:1] | passed | 0.00123 seconds |
+./spec/network_simulator_spec.rb[1:4:2] | passed | 0.00065 seconds |
+./spec/node_spec.rb[1:1:1]              | passed | 0.00023 seconds |
+./spec/node_spec.rb[1:2:1]              | passed | 0.00079 seconds |
+./spec/node_spec.rb[1:2:2]              | passed | 0.00041 seconds |
+./spec/node_spec.rb[1:2:3]              | passed | 0.00022 seconds |
+./spec/node_spec.rb[1:2:4]              | passed | 0.00023 seconds |
+./spec/node_spec.rb[1:3:1:1]            | passed | 0.00014 seconds |
+./spec/node_spec.rb[1:3:1:2]            | passed | 0.00012 seconds |
+./spec/node_spec.rb[1:3:2:1]            | passed | 0.00014 seconds |
+./spec/node_spec.rb[1:3:2:2]            | passed | 0.00011 seconds |
+./spec/rpc_spec.rb[1:1:1]               | passed | 0.00012 seconds |
+./spec/rpc_spec.rb[1:2:1]               | passed | 0.00007 seconds |
+./spec/rpc_spec.rb[1:3:1]               | passed | 0.00009 seconds |
+./spec/rpc_spec.rb[1:4:1]               | passed | 0.00008 seconds |
+./spec/timer_spec.rb[1:1]               | passed | 0.00007 seconds |
+./spec/timer_spec.rb[1:2]               | passed | 0.03063 seconds |
+./spec/timer_spec.rb[1:3]               | passed | 0.0314 seconds  |
