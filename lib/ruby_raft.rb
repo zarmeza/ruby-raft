@@ -1,5 +1,9 @@
 # frozen_string_literal: true
 
+require_relative "ruby_raft/rpc"
+require_relative "ruby_raft/log"
+require_relative "ruby_raft/timer"
+
 module RubyRaft
   VERSION = "0.1.0"
 
